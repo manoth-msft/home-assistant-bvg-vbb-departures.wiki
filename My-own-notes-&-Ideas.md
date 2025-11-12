@@ -4,13 +4,9 @@ Offen
 - readme auf deutsch
 - blacklist certain lines
 - Umbau Readme
-- verbessern der API-stabilität
+   - HACS front&center
+   - Custom installation in separater Doku
+   - Weitere Details in eigenem Abschnitt
+- Verbessern der API-Stabilität
 - manuelles Update-Intervall (?)
 - Nachträgliches Ändern der Konfiguration
-
-PR gestellt
-- Ringbahn
-- Changelog
-
-Done
-- Verbesserung Stop-Auswahl während der Konfiguration
