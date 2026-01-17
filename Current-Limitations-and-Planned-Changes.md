@@ -24,6 +24,7 @@ This document outlines the known shortcomings of the current BVG/VBB Home Assist
 - Re-write install instructions for manual installation.
 - Provide documentation in German as well.
 - Re-structure the **Contributions** section, move to end.
+- Add collapsable sections.
 
 # Repo setup
 - Integrate buttons on top (e.g. stars, downloads, HA version)
