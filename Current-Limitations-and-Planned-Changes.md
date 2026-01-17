@@ -27,7 +27,7 @@ This document outlines the known shortcomings of the current BVG/VBB Home Assist
 - Add collapsable sections.
 
 # Repo setup
-- Integrate buttons on top (e.g. stars, downloads, HA version)
+- Integrate badges on top (e.g. stars, downloads, HA version)
 - Check if repo settings allow external contributions.
 
 ## Configuration flow
